@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Figuras Geométricas</title>
+  <style>
+    body {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      flex-wrap: wrap;
+      }
+
+    .figura{ 
+width: 100px;
+height: 100px;
+margin: 20px;
+transition: all 1s ease;
+    }
+
+.cuadrado{ 
+    background-color: aquamarine;
+}
+
+.rectangulo{ 
+    background-color: bisque;
+    width: 150px;
+    height: 80px;
+}
+.circulo{ 
+    background-color: chocolate;
+    border-radius: 40%;
+}
+.triangulo{ 
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 110px;
+    background-color: cadetblue;
+}
+
+.trasladar { 
+    transform: translate(50px, 50px);
+}
+
+.escalar{ 
+    transform: scale(1.5);
+}
+.rotar{ 
+    transform: rotate(45deg);
+}
+</style>
+</head>
+<body>
+
+  <div class="figura cuadrado trasladar"></div>
+  <div class="figura rectangulo escalar"></div>
+  <div class="figura circulo rotar"></div>
+  <div class="figura triangulo trasladar"></div>
+
+</body>
+</html
